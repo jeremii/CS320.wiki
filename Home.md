@@ -55,7 +55,7 @@ Below is a list of Point of Contacts relevant to this project:
 
 Contact Name:    
 * Ethan Rhodes     
-* Brady Starchen   
+* Brady Starcher
 * Jeremi Swann
 
 
