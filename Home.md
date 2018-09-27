@@ -62,16 +62,6 @@ Contact Name:
 Contact Type:
 All Developers
 
-Discord:
-* Shaw#0013
-* Brady#0526
-* Bobby Buddha#0923
-
-Email:
-* Erhodes7@wvup.edu
-* Bstarch1@wvup.edu
-* jswann1@wvup.edu
-
 
 1.4	Term Definitions
 
