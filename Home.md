@@ -81,12 +81,19 @@ Functional Requirements
 2.1	Summary of Functions
 
 The social media platforms primary function is to:
+
 Register - Completed!
+
 Log In - Completed!
+
 Share Information
+
 Friend Other Users 
+
 Search 
+
 Direct messaging
+
 Group chat
 
 
