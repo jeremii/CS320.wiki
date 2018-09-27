@@ -53,10 +53,24 @@ This Functional and Technical Requirements Document will outline, and include sp
 
 Below is a list of Point of Contacts relevant to this project:
 
-Contact Name     Contact Type     Telephone Number     Discord     Email
-Ethan Rhodes     Developer        304-example          Shaw#0013   Erhodes7@wvup.edu
-Brady Starcher   Developer        304-example          Brady#0526  Bstarch1@wvup.edu
-Jeremi Swann     Developer        304-example    Bobby Buddha#0923 jswann1@wvup.edu
+Contact Name:    
+* Ethan Rhodes     
+* Brady Starchen   
+* Jeremi Swann
+
+
+Contact Type:
+All Developers
+
+Discord:
+* Shaw#0013
+* Brady#0526
+* Bobby Buddha#0923
+
+Email:
+* Erhodes7@wvup.edu
+* Bstarch1@wvup.edu
+* jswann1@wvup.edu
 
 
 1.4	Term Definitions
