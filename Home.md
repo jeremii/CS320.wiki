@@ -103,7 +103,7 @@ To accomplish the above functions, the social media platform will need to have t
 * The user is required to have an email and password
 
 * The users email will be their wvup.edu email issued by the school 
-*   
+ 
 * The user will supply a password upon registering 
 
 * The user needs the ability to login upon registering to the site
