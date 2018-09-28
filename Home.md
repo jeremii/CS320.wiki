@@ -13,7 +13,9 @@ September 2018
 
 Developed by:
 Ethan Rhodes
+
 Brady Starcher 
+
 Jeremi Swann
 
 
