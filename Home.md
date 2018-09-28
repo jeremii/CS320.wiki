@@ -29,12 +29,19 @@ TABLE OF CONTENTS
 Page #
 
 1.0	GENERAL INFORMATION	1
+
 1.1	Purpose	1
+
 1.2	Scope	1
+
 1.3	Points of Contact	1
+
 2.0	FUNCTIONAL REQUIREMENTS	2
+
 2.1	Summary of Functions	3
-2.2	Functional Requirements 	
+
+2.2	Functional Requirements 
+	
 2.1	Relational Diagram	3
 
 
