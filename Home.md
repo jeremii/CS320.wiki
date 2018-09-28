@@ -85,11 +85,11 @@ The social media platforms primary function is to:
 
 * Log In - Completed!
 
-* Share Information
+* Share Information/Posting
 
-* Friend Other Users 
+* Search
 
-* Search 
+* Friend Other Users  
 
 * Direct messaging
 
@@ -105,55 +105,71 @@ Page 3
 
 To accomplish the above functions, the social media platform will need to have the following functionality:
 
-* The user needs the ability to register to the site 
+1. **Registration**:
 
-* The user is required to have an email and password
+     * The user needs the ability to register to the site 
 
-* The users email will be their wvup.edu email issued by the school 
+     * The user is required to have an email and password
+
+     * The users email will be their wvup.edu email issued by the school 
  
-* The user will supply a password upon registering 
+     * The user will supply a password upon registering 
 
-* The user needs the ability to login upon registering to the site
+1. **Logging in and Out**:
 
-* Users will need a secure way to log in and out.  
+     * The user needs the ability to login upon registering to the site
 
-* The user will enter their email followed by their password to log in
+     * Users will need a secure way to log in and out.  
 
-* The user’s password must be encrypted when stored
+     * The user will enter their email followed by their password to log in
 
-* The user needs the ability to log out of the site once logging in. 
+     * The user’s password must be encrypted when stored
 
-* The user needs the ability to change their password
+     * The user needs the ability to log out of the site once logging in. 
 
-* The new password can’t be one of the last three used
+1. **Password Information**:
 
-* The user will need to enter their old password, then the new one twice to confirm changing it 
+     * The user needs the ability to change their password
 
-* The user needs the ability to create a post 
+     * The new password can’t be one of the last three used
 
-* Post require at least one character
+     * The user will need to enter their old password, then the new one twice to confirm changing it 
 
-* Post can’t go above 5120 characters
+1. **Sharing Information/Posting**:
 
-* Post needs to be viewable by friends 
+     * Creating Posts:
 
-* The user needs the ability to delete a post
+          * The user needs the ability to create a post 
 
-* Upon deletion the post shouldn’t be viewable to the user or friends 
+          * Post require at least one character
 
-* The user needs the ability to search for other users
+          * Post can’t go above 5120 characters
 
-* Searches must include anything containing the characters entered
+          * Post needs to be viewable by friends 
 
-* Example: The user types: “Jo” the search should bring back John and Joe.
+     * Deleting Posts:
 
-* The user needs the ability to friend others
+          * The user needs the ability to delete a post
 
-* If users are friends, they can see their friends post
+          * Upon deletion the post shouldn’t be viewable to the user or friends 
 
-* The user needs the ability to unfriend others
+1. **Search**:
 
-* If users are no longer friends, their post will once again be hidden from each other
+     * The user needs the ability to search for other users
+
+     * Searches must include anything containing the characters entered
+
+     * Example: The user types: “Jo” the search should bring back John and Joe.
+
+1. **Friending Others**:
+
+     * The user needs the ability to friend others
+
+     * If users are friends, they can see their friends post
+
+     * The user needs the ability to unfriend others
+
+     * If users are no longer friends, their post will once again be hidden from each other
 
 
 
