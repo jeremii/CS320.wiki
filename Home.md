@@ -19,7 +19,7 @@ West Virginia University at Parkersburg
 ## 2.    FUNCTIONAL REQUIREMENTS
 #### 2.1   Summary of Functions
 #### 2.2   Functional Requirements 	
-#### 2.1   Relational Diagram
+#### 2.3   Diagrams
 
 ***
 
@@ -108,3 +108,8 @@ To accomplish the above functions, the social media platform will need to have t
         6.3.2 Follow or unfollow button for each name.
 
 ***
+
+## 2.3	Diagrams
+
+### UML Diagram
+![UML Design](https://raw.githubusercontent.com/jeremii/CS320/f11160643ede694732d3f0e2d6e5906082e947d9/Design/UML%20diagram.png)
