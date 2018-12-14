@@ -14,7 +14,6 @@ West Virginia University at Parkersburg
 # TABLE OF CONTENTS
 ## 1.   GENERAL INFORMATION
 #### 1.1   Purpose
-#### 1.2   Scope
 
 ## 2.    FUNCTIONAL REQUIREMENTS
 #### 2.1   Summary of Functions
