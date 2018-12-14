@@ -4,7 +4,9 @@
 
 
 **Jeremi Swann**
+
 CS 320 - Object-oriented Design
+
 West Virginia University at Parkersburg
 
 ***
@@ -24,6 +26,8 @@ West Virginia University at Parkersburg
 # GENERAL INFORMATION
 ## 1.1. Purpose
 This is a social media concept app for WVU-P to promote better grades.
+
+***
 
 # FUNCTIONAL REQUIREMENTS
 #### 2.1 Summary of Functions
@@ -46,18 +50,18 @@ The social media platforms primary function is to:
 To accomplish the above functions, the social media platform will need to have the following functionality:
 
 ### 1. **Registration / Login**
-    1.1 Registration 
-        1.1.1 The user is required to have an email and password
-            1.1.1.1 The users email will be their wvup.edu email issued by the school   
-            1.1.1.2 The user will supply a password upon registering 
-    1.2 Login
-        1.2.1 Users will need a secure way to log in and out.  
-            1.2.1.1 The user will enter their email followed by their password to log in
-            1.2.1.2 The user’s password must be hashed when stored
-            1.2.1.3 The user needs the ability to log out of the site once logging in. 
-        1.2.2 Change Password
-            1.2.2.1 The new password can’t be one of the last three used
-            1.2.2.2 The user will need to enter their old password, then the new one twice to confirm changing it
+1.1 Registration 
+    1.1.1 The user is required to have an email and password
+        1.1.1.1 The users email will be their wvup.edu email issued by the school   
+        1.1.1.2 The user will supply a password upon registering 
+1.2 Login
+    1.2.1 Users will need a secure way to log in and out.  
+        1.2.1.1 The user will enter their email followed by their password to log in
+        1.2.1.2 The user’s password must be hashed when stored
+        1.2.1.3 The user needs the ability to log out of the site once logging in. 
+    1.2.2 Change Password
+        1.2.2.1 The new password can’t be one of the last three used
+        1.2.2.2 The user will need to enter their old password, then the new one twice to confirm changing it
 ### 2. **User Profiles**
     2.1 Name
         2.1.1 Show Name
