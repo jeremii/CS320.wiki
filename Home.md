@@ -3,7 +3,7 @@
 ##### Design Document
 
 
-**Jeremi Swann**
+** Jeremi S. **
 
 CS 320 - Object-oriented Design
 
